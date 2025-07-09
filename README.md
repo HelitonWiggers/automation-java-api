@@ -113,7 +113,8 @@ Até o momento, **nenhum bug foi identificado** nos endpoints públicos utilizad
 - ✅ **Relatório Allure configurado e funcionando**
 - ✅ **Separação de responsabilidades por classe**
 - ✅ **Validação de fluxos positivos e negativos**
-- 🔄 Pipeline CI/CD (não implementado, mas recomendável com GitHub Actions)
+- 🔄 Pipeline CI/CD implementado utilizando GitLab CI, com execução automática dos testes via mvn clean test e geração de relatórios Allure. A configuração está definida no arquivo .gitlab-ci.yml.
+
 
 ---
 
