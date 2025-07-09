@@ -3,6 +3,10 @@ image: maven:3.9.6-eclipse-temurin-21
 stages:
   - test
 
+cache:
+  paths:
+    - .m2/repository
+
 test:
   stage: test
   script:
@@ -11,3 +15,4 @@ test:
     when: always
     paths:
       - target/allure-results
+    expire_in: 1 week
