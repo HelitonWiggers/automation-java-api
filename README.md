@@ -45,7 +45,7 @@ Este README está presente na **branch `main`**, conforme solicitado.
 
 ```bash
 # Clonar o projeto
-git clone https://gitlab.com/helitonwiggers2/automation-java-api.git
+git clone https://github.com/helitonwiggers/automation-java-api.git
 cd automation-java-api
 
 # Executar todos os testes
@@ -113,7 +113,7 @@ Até o momento, **nenhum bug foi identificado** nos endpoints públicos utilizad
 - ✅ **Relatório Allure configurado e funcionando**
 - ✅ **Separação de responsabilidades por classe**
 - ✅ **Validação de fluxos positivos e negativos**
-- 🔄 Pipeline CI/CD implementado utilizando GitLab CI, com execução automática dos testes via mvn clean test e geração de relatórios Allure. A configuração está definida no arquivo .gitlab-ci.yml.
+- 🔄 Pipeline CI/CD implementado utilizando Github Actions, com execução automática dos testes via mvn clean test e geração de relatórios Allure. A configuração está definida no arquivo .maven-test.yml.
 
 
 ---
